@@ -1,0 +1,16 @@
+# Maven 构建产物
+target/
+
+# IntelliJ IDEA / Eclipse 项目缓存
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# 操作系统与临时文件
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak

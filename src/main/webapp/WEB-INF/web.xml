@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0">
+    <display-name>earth-online</display-name>
+    <!-- 默认首页路由至 ShouYeServlet，由服务器端先查 Session、数据库概况与 Cookie 后转发 index.jsp -->
+    <welcome-file-list>
+        <welcome-file>shouye</welcome-file>
+    </welcome-file-list>
+</web-app>
