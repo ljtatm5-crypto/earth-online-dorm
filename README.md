@@ -1,7 +1,8 @@
 # 🌍 地球 Online · 宿主个人生活成长管理系统
 
 > 《Web 应用开发》期末大作业（选题二：地球 Online）  
-> 基于 **4K 漫画宿舍全景场景交互 + Java Servlet / JSP (EL & JSTL) + JDBC + MySQL 9.0** 构建的个人生活成长记录与激励系统。
+> 基于 **4K 漫画宿舍全景场景交互 + Java Servlet / JSP (EL & JSTL) + JDBC + MySQL 9.0** 构建的个人生活成长记录与激励系统。  
+> 🌐 **在线静态体验网址**：https://ljtatm5-crypto.github.io/earth-online-dorm/
 
 ---
 
